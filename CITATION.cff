@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "sharpecheck: multiple-testing diagnostics for trading strategy backtests"
+message: "If you use this software, please cite it."
+type: software
+authors:
+  - given-names: Manav
+    family-names: Mishra
+    email: manavmishra260205@gmail.com
+repository-code: "https://github.com/manavmishra-cloud/sharpecheck"
+license: MIT
+version: 0.1.0

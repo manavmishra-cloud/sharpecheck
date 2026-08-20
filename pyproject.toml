@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sharpecheck"
+version = "0.1.0"
+description = "Is your backtest's Sharpe ratio real, or did you test a thousand strategies?"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Manav Mishra", email = "manavmishra260205@gmail.com" }]
+keywords = ["quantitative-finance", "backtesting", "overfitting", "sharpe-ratio",
+            "multiple-testing", "cross-validation"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business :: Financial :: Investment",
+  "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = ["numpy>=1.22", "scipy>=1.9", "pandas>=1.5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "matplotlib>=3.6"]
+
+[project.urls]
+Homepage = "https://github.com/manavmishra-cloud/sharpecheck"
+Issues = "https://github.com/manavmishra-cloud/sharpecheck/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
